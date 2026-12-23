@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Register for Entoto Green Run 2027 | Addis Ababa Charity Run</title>
+  <meta name="description" content="Register online for Entoto Green Run 2027 before Sunday, 28 February 2027. Entry fees from 200 Birr, and every registration plants five seedlings on the hills.">
+  <meta name="author" content="Your Full Name">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body id="top">
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header">
+    <div class="header-inner">
+
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="images/logo.svg"
+             alt="Entoto Green Run 2027 — go to home page"
+             width="96" height="96">
+        <span class="brand-name">Entoto Green Run <span class="brand-year">2027</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="race-info.html">Race Info</a></li>
+          <li><a class="nav-link" href="register.html" aria-current="page">Register</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <header class="page-head">
+        <h1>Register for Entoto Green Run 2027</h1>
+        <p class="lead">
+          Entry is 200 Birr for the Kids Run, 500 Birr for the Fun Run and 800 Birr
+          for the Challenge Run; the Early-Bird 10&nbsp;km is sold out. Registration
+          closes on Sunday, 28 February 2027. After you register, the club emails
+          your bib number and the race-day guide within two working days.
+        </p>
+      </header>
+
+      <section class="form-section" aria-labelledby="form-heading">
+        <h2 class="section-title" id="form-heading">Online entry form</h2>
+
+        <p class="form-note">
+          Fields marked <span class="form-note-mark" aria-hidden="true"></span><span class="visually-hidden">with an asterisk</span>
+          are required. Everything else is optional.
+        </p>
+
+        <form class="form" action="/register" method="post" enctype="multipart/form-data">
+
+          <!-- runner -->
+          <fieldset class="fieldset">
+            <legend class="legend">Runner details</legend>
+
+            <div class="field-grid">
+
+              <div class="field field-full">
+                <label class="label label-required" for="full-name">Full name</label>
+                <input class="control" type="text" id="full-name" name="full-name"
+                       autocomplete="name" minlength="3" maxlength="60"
+                       placeholder="As it should appear on your certificate" required>
+              </div>
+
+              <div class="field">
+                <label class="label label-required" for="email">Email address</label>
+                <input class="control" type="email" id="email" name="email"
+                       autocomplete="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="field">
+                <label class="label label-required" for="phone">Phone number</label>
+                <input class="control" type="tel" id="phone" name="phone"
+                       inputmode="numeric" autocomplete="tel"
+                       pattern="[0-9]{10}" title="Ten digits, for example 0912345678"
+                       aria-describedby="phone-hint" required>
+                <p class="hint" id="phone-hint">
+                  Ten digits, for example 0912345678. No spaces and no country code.
+                </p>
+              </div>
+
+              <div class="field">
+                <label class="label label-required" for="dob">Date of birth</label>
+                <input class="control" type="date" id="dob" name="date-of-birth"
+                       max="2021-03-14" aria-describedby="dob-hint" required>
+                <p class="hint" id="dob-hint">
+                  Runners must be at least 6 years old on 14 March 2027.
+                </p>
+              </div>
+
+            </div>
+          </fieldset>
+
+          <!-- race -->
+          <fieldset class="fieldset">
+            <legend class="legend">Race details</legend>
+
+            <div class="field-grid">
+
+              <div class="field">
+                <label class="label" for="event">Event</label>
+                <input class="control" type="text" id="event" name="event"
+                       value="Entoto Green Run 2027" readonly>
+                <p class="hint">This field is filled in for you.</p>
+              </div>
+
+              <div class="field">
+                <label class="label" for="tshirt">T-shirt size</label>
+                <select class="control" id="tshirt" name="tshirt-size">
+                  <option value="xs">XS</option>
+                  <option value="s">S</option>
+                  <option value="m" selected>M</option>
+                  <option value="l">L</option>
+                  <option value="xl">XL</option>
+                  <option value="xxl">XXL</option>
+                </select>
+              </div>
+
+              <div class="field field-full">
+                <p class="label label-required" id="category-label">Race category</p>
+
+                <div class="choices" role="radiogroup" aria-labelledby="category-label">
+
+                  <label class="choice" for="category-kids">
+                    <input class="choice-input" type="radio" id="category-kids"
+                           name="category" value="kids-run">
+                    <span class="choice-text">Kids Run &mdash; 2&nbsp;km &middot; 200 Birr &middot; 07:00</span>
+                  </label>
+
+                  <label class="choice" for="category-fun">
+                    <input class="choice-input" type="radio" id="category-fun"
+                           name="category" value="fun-run" checked>
+                    <span class="choice-text">Fun Run &mdash; 5&nbsp;km &middot; 500 Birr &middot; 07:45</span>
+                  </label>
+
+                  <label class="choice" for="category-challenge">
+                    <input class="choice-input" type="radio" id="category-challenge"
+                           name="category" value="challenge-run">
+                    <span class="choice-text">Challenge Run &mdash; 10&nbsp;km &middot; 800 Birr &middot; 08:30</span>
+                  </label>
+
+                  <label class="choice choice-disabled" for="category-earlybird">
+                    <input class="choice-input" type="radio" id="category-earlybird"
+                           name="category" value="early-bird-10k" disabled>
+                    <span class="choice-text">Early-Bird 10&nbsp;km &mdash; 600 Birr &middot; SOLD OUT</span>
+                  </label>
+
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label" for="supporters">Supporters attending</label>
+                <input class="control" type="number" id="supporters" name="supporters"
+                       min="0" max="5" step="1" value="0"
+                       aria-describedby="supporters-hint">
+                <p class="hint" id="supporters-hint">
+                  Family or friends coming to cheer, from 0 to 5.
+                </p>
+              </div>
+
+            </div>
+          </fieldset>
+
+          <!-- volunteering -->
+          <fieldset class="fieldset">
+            <legend class="legend">Volunteering</legend>
+
+            <p class="label" id="volunteer-label">Where could you help?</p>
+            <p class="hint hint-block">
+              Optional. Tick as many as you like &mdash; the club will contact you
+              after race day.
+            </p>
+
+            <div class="choices" role="group" aria-labelledby="volunteer-label">
+
+              <label class="choice" for="vol-water">
+                <input class="choice-input" type="checkbox" id="vol-water"
+                       name="volunteer" value="water-station">
+                <span class="choice-text">Water station on race day</span>
+              </label>
+
+              <label class="choice" for="vol-desk">
+                <input class="choice-input" type="checkbox" id="vol-desk"
+                       name="volunteer" value="registration-desk">
+                <span class="choice-text">Registration desk in the week before</span>
+              </label>
+
+              <label class="choice" for="vol-plant">
+                <input class="choice-input" type="checkbox" id="vol-plant"
+                       name="volunteer" value="tree-planting-day">
+                <span class="choice-text">Tree-planting day on the Entoto hills</span>
+              </label>
+
+              <label class="choice" for="vol-cheer">
+                <input class="choice-input" type="checkbox" id="vol-cheer"
+                       name="volunteer" value="finish-line-cheers">
+                <span class="choice-text">Finish-line cheering and medals</span>
+              </label>
+
+            </div>
+          </fieldset>
+
+          <!-- health + extras -->
+          <fieldset class="fieldset">
+            <legend class="legend">Health and extras</legend>
+
+            <div class="field-grid">
+
+              <div class="field field-full">
+                <label class="label" for="clearance">Medical clearance</label>
+                <input class="control control-file" type="file" id="clearance"
+                       name="medical-clearance"
+                       accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"
+                       aria-describedby="clearance-hint">
+                <p class="hint" id="clearance-hint">
+                  Optional. PDF, JPG or PNG only. Needed only if you told us about a
+                  medical condition.
+                </p>
+              </div>
+
+              <div class="field field-full">
+                <label class="label" for="message">Message to the organisers</label>
+                <textarea class="control" id="message" name="message" rows="5"
+                          maxlength="300"
+                          placeholder="Anything we should know before race day"
+                          aria-describedby="message-hint"></textarea>
+                <p class="hint" id="message-hint">Optional. Maximum 300 characters.</p>
+              </div>
+
+            </div>
+          </fieldset>
+
+          <!-- agreement -->
+          <fieldset class="fieldset">
+            <legend class="legend">Agreement</legend>
+
+            <label class="choice choice-agree" for="agree">
+              <input class="choice-input" type="checkbox" id="agree"
+                     name="agreement" value="accepted" required>
+              <span class="choice-text">
+                I have read the race rules and I accept them. Read the
+                <a href="race-info.html#faq">race-day FAQ</a> first if you are not sure.
+              </span>
+            </label>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send my registration</button>
+              <button class="btn btn-ghost" type="reset">Clear the form</button>
+            </div>
+          </fieldset>
+
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <div class="footer-col">
+        <p class="footer-name">Entoto Green &amp; Clean Club</p>
+        <p class="footer-copy">&copy; 2027 Entoto Green &amp; Clean Club. All rights reserved.</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-copy">
+          Questions? Email
+          <a class="footer-link" href="mailto:info@entotogreenrun.example">info@entotogreenrun.example</a>
+        </p>
+      </div>
+
+      <ul class="social">
+        <li><a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a class="social-link" href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      </ul>
+
+      <a class="to-top" href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+
+    </div>
+  </footer>
+
+</body>
+</html>

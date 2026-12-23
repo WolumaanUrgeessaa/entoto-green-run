@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="A group of runners on a tree-lined route">
+  <rect width="640" height="400" fill="#1a6b4a"/>
+  <circle cx="130" cy="90" r="58" fill="#a8dc7a" opacity="0.28"/>
+  <path d="M0 288 C 140 250 280 286 420 262 C 540 242 600 276 640 258 L640 400 L0 400 Z" fill="#0b2e22" opacity="0.75"/>
+  <g stroke="#a8dc7a" stroke-width="9" stroke-linecap="round" fill="none">
+    <circle cx="200" cy="176" r="13" fill="#a8dc7a" stroke="none"/>
+    <path d="M200 190 v34 M200 224 l-15 24 M200 224 l17 22 M200 202 l-21 13 M200 202 l21 11"/>
+    <circle cx="320" cy="186" r="12" fill="#a8dc7a" stroke="none"/>
+    <path d="M320 199 v32 M320 231 l-14 22 M320 231 l16 20 M320 210 l-19 12 M320 210 l19 10"/>
+    <circle cx="440" cy="178" r="13" fill="#a8dc7a" stroke="none"/>
+    <path d="M440 192 v34 M440 226 l-15 24 M440 226 l17 22 M440 204 l-21 13 M440 204 l21 11"/>
+  </g>
+  <path d="M0 342 C 170 312 330 344 490 322 C 560 314 610 330 640 320 L640 400 L0 400 Z" fill="#0b2e22"/>
+</svg>

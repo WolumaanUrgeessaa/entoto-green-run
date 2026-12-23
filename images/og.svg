@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Entoto Green Run 2027, Sunday 14 March 2027, Entoto Park, Addis Ababa">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2e22"/>
+      <stop offset="1" stop-color="#1a6b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <path d="M0 470 C 240 410 480 470 720 438 C 960 406 1100 460 1200 436 L1200 630 L0 630 Z" fill="#0b2e22" opacity="0.7"/>
+  <circle cx="1000" cy="150" r="90" fill="#a8dc7a" opacity="0.22"/>
+  <text x="80" y="260" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Entoto Green Run</text>
+  <text x="80" y="350" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="96" font-weight="700" fill="#a8dc7a">2027</text>
+  <text x="80" y="420" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="30" fill="#f6f4ec">Sunday, 14 March 2027 &middot; Entoto Park, Addis Ababa</text>
+  <text x="80" y="470" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" fill="#a8dc7a">Every registration plants five seedlings.</text>
+</svg>

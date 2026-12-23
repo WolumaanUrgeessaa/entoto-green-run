@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="An early-morning start line with a clock">
+  <rect width="640" height="400" fill="#12211c"/>
+  <circle cx="320" cy="160" r="82" fill="none" stroke="#a8dc7a" stroke-width="10"/>
+  <path d="M320 108 V160 L356 186" stroke="#a8dc7a" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <g fill="#14563c">
+    <rect x="60" y="300" width="520" height="18" rx="9"/>
+    <rect x="120" y="318" width="18" height="60" rx="9"/>
+    <rect x="502" y="318" width="18" height="60" rx="9"/>
+  </g>
+  <g stroke="#22995f" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.85">
+    <circle cx="200" cy="236" r="12" fill="#22995f" stroke="none"/>
+    <path d="M200 249 v30 M200 279 l-13 22 M200 279 l14 20 M200 260 l-19 11 M200 260 l19 9"/>
+    <circle cx="450" cy="240" r="12" fill="#22995f" stroke="none"/>
+    <path d="M450 253 v30 M450 283 l-13 22 M450 283 l14 20 M450 264 l-19 11 M450 264 l19 9"/>
+  </g>
+</svg>

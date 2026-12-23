@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Runners on a tree-covered hill in Entoto Park at sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2e22"/>
+      <stop offset="0.6" stop-color="#14563c"/>
+      <stop offset="1" stop-color="#1f7a54"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1220" cy="250" r="150" fill="#a8dc7a" opacity="0.12"/>
+  <circle cx="1220" cy="250" r="80" fill="#a8dc7a" opacity="0.28"/>
+  <path d="M0 660 C 240 560 520 620 780 580 C 1060 536 1300 620 1600 560 L1600 900 L0 900 Z" fill="#0b2e22" opacity="0.55"/>
+  <g fill="#0b2e22" opacity="0.9">
+    <path d="M200 700 l34 -80 l34 80 z"/><path d="M300 688 l28 -66 l28 66 z"/>
+    <path d="M392 704 l32 -76 l32 76 z"/><path d="M1180 706 l36 -84 l36 84 z"/>
+    <path d="M1290 692 l30 -70 l30 70 z"/><path d="M1392 708 l34 -80 l34 80 z"/>
+    <path d="M1490 694 l28 -66 l28 66 z"/>
+  </g>
+  <path d="M0 760 C 280 690 560 770 840 730 C 1120 690 1360 770 1600 720 L1600 900 L0 900 Z" fill="#0b2e22"/>
+  <g fill="#a8dc7a" stroke="#a8dc7a" stroke-width="8" stroke-linecap="round">
+    <circle cx="700" cy="742" r="9" fill="#a8dc7a" stroke="none"/>
+    <path d="M700 756 v32 M700 788 l-14 22 M700 788 l16 20 M700 768 l-20 14 M700 768 l20 12" fill="none"/>
+    <circle cx="820" cy="748" r="8" fill="#a8dc7a" stroke="none"/>
+    <path d="M820 761 v28 M820 789 l-12 20 M820 789 l14 18 M820 772 l-18 12 M820 772 l18 10" fill="none"/>
+    <circle cx="930" cy="738" r="10" fill="#a8dc7a" stroke="none"/>
+    <path d="M930 753 v34 M930 787 l-15 24 M930 787 l18 22 M930 766 l-22 14 M930 766 l22 12" fill="none"/>
+  </g>
+</svg>

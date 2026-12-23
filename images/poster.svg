@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Poster for the Entoto Green Run 2027 promotional film">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2e22"/>
+      <stop offset="1" stop-color="#1a6b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#g)"/>
+  <path d="M0 520 C 240 460 480 520 720 488 C 960 456 1160 512 1280 486 L1280 720 L0 720 Z" fill="#0b2e22" opacity="0.7"/>
+  <circle cx="640" cy="300" r="88" fill="#a8dc7a" opacity="0.92"/>
+  <path d="M614 262 L688 300 L614 338 Z" fill="#0b2e22"/>
+  <text x="640" y="500" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Entoto Green Run 2027</text>
+  <text x="640" y="552" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" fill="#a8dc7a">Official film &middot; 14 March 2027</text>
+</svg>

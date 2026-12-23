@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Three children running along a path">
+  <rect width="640" height="400" fill="#a8dc7a"/>
+  <circle cx="520" cy="86" r="54" fill="#f6f4ec" opacity="0.65"/>
+  <path d="M0 300 C 130 262 260 292 380 272 C 500 252 580 288 640 266 L640 400 L0 400 Z" fill="#22995f"/>
+  <g stroke="#0b2e22" stroke-width="9" stroke-linecap="round" fill="none">
+    <circle cx="160" cy="182" r="13" fill="#0b2e22" stroke="none"/>
+    <path d="M160 196 v32 M160 228 l-14 24 M160 228 l16 22 M160 208 l-20 12 M160 208 l20 10"/>
+    <circle cx="300" cy="196" r="11" fill="#0b2e22" stroke="none"/>
+    <path d="M300 208 v28 M300 236 l-12 20 M300 236 l14 18 M300 218 l-18 10 M300 218 l18 8"/>
+    <circle cx="430" cy="190" r="12" fill="#0b2e22" stroke="none"/>
+    <path d="M430 203 v30 M430 233 l-13 22 M430 233 l15 20 M430 214 l-19 11 M430 214 l19 9"/>
+  </g>
+  <path d="M0 348 C 170 318 330 350 490 330 C 560 322 610 336 640 328 L640 400 L0 400 Z" fill="#0b2e22"/>
+</svg>

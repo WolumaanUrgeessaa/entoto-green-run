@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="A runner climbing a steep hill">
+  <rect width="640" height="400" fill="#14563c"/>
+  <circle cx="500" cy="80" r="52" fill="#a8dc7a" opacity="0.22"/>
+  <path d="M0 400 L0 320 C 160 300 300 220 420 176 C 520 140 590 128 640 122 L640 400 Z" fill="#22995f"/>
+  <path d="M0 400 L0 352 C 180 336 330 268 460 226 C 550 198 610 190 640 186 L640 400 Z" fill="#0b2e22"/>
+  <g stroke="#a8dc7a" stroke-width="10" stroke-linecap="round" fill="none">
+    <circle cx="300" cy="196" r="14" fill="#a8dc7a" stroke="none"/>
+    <path d="M300 211 v36 M300 247 l-18 26 M300 247 l16 24 M300 226 l-24 14 M300 226 l24 12"/>
+  </g>
+  <g stroke="#f6f4ec" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.8">
+    <circle cx="430" cy="168" r="11" fill="#f6f4ec" stroke="none"/>
+    <path d="M430 180 v28 M430 208 l-13 20 M430 208 l12 18 M430 192 l-18 10 M430 192 l18 8"/>
+  </g>
+</svg>
